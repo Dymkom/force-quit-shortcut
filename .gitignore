@@ -6,3 +6,5 @@ samples
 *.log
 locale
 *.compiled
+.New/
+*.zip
