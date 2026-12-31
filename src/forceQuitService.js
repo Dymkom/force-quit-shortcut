@@ -1,4 +1,6 @@
 /*
+ * SPDX-FileCopyrightText: 2025-2026 Arnis K
+ * SPDX-FileCopyrightText: 2026 Dymko
  * SPDX-License-Identifier: GPL-3.0-or-later
  * forceQuitService.js - D-Bus service backing the Force Quit Applications
  * window. Provides the list of running applications (with their PIDs) and

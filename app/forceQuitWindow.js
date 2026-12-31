@@ -1,6 +1,9 @@
 #!@GJS@ -m
 /*
+ * SPDX-FileCopyrightText: 2025-2026 Arnis K
+ * SPDX-FileCopyrightText: 2026 Dymko
  * SPDX-License-Identifier: GPL-3.0-or-later
+ * Author: Arnis K <https://github.com/kem-a>
  * forceQuitWindow.js - Standalone GTK4 "Force Quit Applications" window.
  * Launched by the Force Quit Shortcut extension. Retrieves the list of
  * running applications and requests process termination through the
