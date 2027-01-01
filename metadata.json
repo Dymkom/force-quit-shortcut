@@ -2,7 +2,7 @@
   "uuid": "force-quit-shortcut@dymkom",
   "name": "Force Quit Shortcut",
   "description": "A macOS-style Force Quit applications window.",
-  "shell-version": [ "45", "46", "47", "48", "49", "50", "51" ],
+  "shell-version": [ "50", "51" ],
   "url": "https://github.com/Dymkom/force-quit-shortcut",
   "gettext-domain": "force-quit-shortcut",
   "version-name": "1.0.0"

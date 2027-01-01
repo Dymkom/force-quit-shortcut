@@ -1,9 +1,14 @@
 <!-- Row 1: install & reach -->
 <div align="right">
-
-![Shell 45–51](https://img.shields.io/badge/GNOME_Shell-45–51-informational?style=for-the-badge&logo=gnome&logoColor=white)
-[![License](https://img.shields.io/github/license/Dymkom/force-quit-shortcut?style=for-the-badge)](https://github.com/Dymkom/force-quit-shortcut/blob/main/LICENSE)
-
+  <a href="https://extensions.gnome.org/extension/11068/force-quit-shortcut/">
+    <img src="https://img.shields.io/badge/Install%20from-extensions.gnome.org-1c71d8?style=for-the-badge&logo=gnome&logoColor=white" alt="Install from extensions.gnome.org"/>
+  </a>
+</div>
+<div align="right">
+  <img src="https://img.shields.io/badge/GNOME_Shell-50--51-e66100?style=for-the-badge&logo=gnome&logoColor=white" alt="GNOME Shell 50–51"/>
+  <a href="https://github.com/Dymkom/force-quit-shortcut/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/Dymkom/force-quit-shortcut?style=for-the-badge&color=2ec27e" alt="License"/>
+  </a>
 </div>
 
 <h1 align="center">Force Quit Shortcut</h1>
